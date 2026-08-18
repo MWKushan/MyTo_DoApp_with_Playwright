@@ -1,0 +1,32 @@
+{
+  "name": "my_to_doapp_with_playwright",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript automation framework for TodoMVC",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:mobile": "playwright test --project=mobile-chrome",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:add": "playwright test tests/specs/todo-add.spec.ts",
+    "test:complete": "playwright test tests/specs/todo-complete.spec.ts",
+    "test:edit": "playwright test tests/specs/todo-edit.spec.ts",
+    "test:delete": "playwright test tests/specs/todo-delete.spec.ts",
+    "test:filter": "playwright test tests/specs/todo-filter.spec.ts",
+    "test:clear": "playwright test tests/specs/todo-clear.spec.ts",
+    "test:persistence": "playwright test tests/specs/todo-persistence.spec.ts",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["playwright", "typescript", "todomvc", "automation", "e2e"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.0",
+    "typescript": "^6.0.3"
+  }
+}
